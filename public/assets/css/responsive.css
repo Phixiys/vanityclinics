@@ -1,0 +1,232 @@
+@media screen and (min-width: 1800px) {
+  .ct_about_section:before {
+    height: 85%;
+  }
+}
+
+/* @media screen and (min-width: 1576px) {
+  .ct_about_section:before {
+    height: 85%;
+  }
+} */
+
+@media screen and (min-width: 1400px) {
+
+  header,
+  .ct_px_80 {
+    padding-inline: 80px;
+  }
+
+  .ct_nav_menu ul li a,
+  .ct_outlin_btn,
+  .ct_skin_btn {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .ct_nav_menu ul {
+    position: fixed;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 300px;
+    background-color: #ecdfcc;
+    right: 0px;
+    top: 0px;
+    z-index: 9999;
+    padding: 60px 20px;
+    transition: 0.4s ease all;
+    transform: scale(0);
+    height: 100vh;
+    transform-origin: top right;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .ct_res_white_btn_1199 {
+    background-color: #fff;
+  }
+
+  .ct_nav_menu.ct_menu_show ul {
+    transform: scale(1);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .ct_menu_bar,
+  .ct_close_bar {
+    display: block;
+  }
+
+  .ct_close_bar {
+    position: absolute;
+    background-color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 10px;
+    right: 10px;
+    transition: 0.4s ease all;
+  }
+
+  .ct_close_bar:hover {
+    background-color: var(--dark_skin_clr);
+  }
+
+  .ct_close_bar:hover i {
+    transform: rotate(360deg);
+  }
+
+  .ct_about_section:before {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .ct_why_book_img img {
+    max-width: 100%;
+    border-radius: 30px;
+  }
+
+  .ct_fs_35 {
+    font-size: 28px;
+  }
+
+  .ct_mobile_filter_category .ct_mobile_filter_category_content {
+    position: fixed;
+    width: 300px;
+    top: 0px;
+    z-index: 9999;
+    left: -100% !important;
+    top: 0px;
+    border-radius: 0px;
+    padding-top: 50px;
+    overflow-y: auto;
+    transition: 0.6s ease all;
+    left: 0px;
+    background-color: #f7f2ea;
+  }
+
+  .ct_mobile_filter_category {
+    position: fixed;
+    z-index: 99;
+    z-index: 99;
+  }
+
+  .ct_category_close_btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 22px;
+    cursor: pointer;
+  }
+
+  .ct_mobile_filter_category .ct_mobile_filter_category_content.active {
+    left: 0px !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .ct_fs_60 {
+    font-size: 40px;
+  }
+
+  .ct_navbar {
+    padding-block: 10px;
+  }
+
+  .ct_about_section:before {
+    display: none;
+  }
+
+  .ct_fs_24 {
+    font-size: 20px;
+  }
+
+  .ct_flex_direction_col_767,
+  .ct_testimonial_card {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 10px !important;
+  }
+
+  .ct_testimonial_card {
+    gap: 20px;
+  }
+
+  .ct_fs_45 {
+    font-size: 22px;
+  }
+
+  .ct_fs_20 {
+    font-size: 18px;
+  }
+
+  .ct_fs_18 {
+    font-size: 16px;
+  }
+
+  .ct_book_appointment_bg {
+    padding: 30px;
+  }
+
+  .ct_logo img {
+    max-width: 140px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+
+  .ct_outlin_btn,
+  .ct_skin_btn,
+  .ct_black_btn {
+    /* padding-inline: 8px 20px; */
+    height: 40px;
+  }
+
+  .ct_fs_60 {
+    font-size: 30px;
+  }
+
+  header,
+  .ct_px_80 {
+    padding-inline: 15px;
+  }
+
+  .ct_subfooter {
+    padding-inline: 30px;
+  }
+
+  .ct_support_form_main {
+    padding: 20px;
+  }
+
+  .ct_my_booking_tab .nav-pills {
+    flex-direction: column;
+  }
+
+  .ct_my_booking_tab .nav-pills button {
+    width: 100%;
+  }
+
+  .ct_flex_direction_col_575 {
+    flex-direction: column;
+  }
+
+  .ct_mobile_filter_category .ct_skin_btn {
+    height: auto;
+  }
+
+  .ct_login_section {
+    padding: 0px 15px 30px;
+  }
+}
+
+@media screen and (max-width:510px) {
+  .ct_treatment_tab.nav-pills {
+    gap: 30px;
+  }
+}
